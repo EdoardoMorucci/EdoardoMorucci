@@ -2,7 +2,7 @@
 # Hi there 👋 I'm Edoardo!
 
 ## Work and Education
-- 🔧 Currently, I'm a Machine Learning Engineer at Gemmo AI
+- 🔧 Currently, I'm AI Engineer @ Data Reply
 - 🎓 Graduated with honors in Master of AI and Data Engineering
 - 🎓 Bachelor's degree in Computer Engineering
 
