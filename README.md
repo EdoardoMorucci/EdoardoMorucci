@@ -19,7 +19,7 @@ MSc in AI & Data Engineering (honors) · BSc Computer Engineering · Based in It
 | [**fortezza-basket-curs**](https://github.com/EdoardoMorucci/fortezza-basket-curs) | Team website + summer camp registration with Stripe & email |
 | [**basket-stats-2**](https://github.com/EdoardoMorucci/basket-stats-2) | Live offensive-scheme stats for basketball (iPad / sideline UX) |
 
-Also: [vittoria-gifts-registry](https://github.com/EdoardoMorucci/vittoria-gifts-registry) · [CreditLens](https://github.com/EdoardoMorucci/creditlens)
+Also: [vittoria-gifts-registry](https://github.com/EdoardoMorucci/vittoria-gifts-registry) · [creditlens-agentic](https://github.com/EdoardoMorucci/creditlens-agentic)
 
 ---
 
@@ -28,7 +28,7 @@ Also: [vittoria-gifts-registry](https://github.com/EdoardoMorucci/vittoria-gifts
 | Event | Project | Focus |
 |-------|---------|--------|
 | **Hackapizza** | [spackhetti-hackapizza-2](https://github.com/EdoardoMorucci/spackhetti-hackapizza-2) | Multi-agent bidding / strategy system (team fork) |
-| **Lending / fintech hackathon** | [creditlens](https://github.com/EdoardoMorucci/creditlens) | AI-assisted credit decisioning UI + backend |
+| **Lending / fintech hackathon** | [creditlens-agentic](https://github.com/EdoardoMorucci/creditlens-agentic) | LangGraph credit assessment — gap agent, HITL, Potential Score |
 
 ---
 
@@ -38,6 +38,7 @@ Also: [vittoria-gifts-registry](https://github.com/EdoardoMorucci/vittoria-gifts
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97706?style=flat&logo=anthropic&logoColor=white)
 ![AWS Bedrock](https://img.shields.io/badge/AWS%20Bedrock-232F3E?style=flat&logo=amazon-aws&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-000000?style=flat&logo=anthropic&logoColor=white)
